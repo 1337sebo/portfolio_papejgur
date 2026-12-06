@@ -17,7 +17,7 @@ async function handleApplicationMicSelect(interaction) {
 
   const modal = new ModalBuilder()
     .setCustomId(`${APP_MODAL_PREFIX}:${categoryId}:${supportRoleId}:${acceptRoleId || ''}:${mic}`)
-    .setTitle('Podanie o dołączenie');
+    .setTitle('Podanie o dołączenie do Administracji');
 
   const ageInput = new TextInputBuilder()
     .setCustomId(MODAL_FIELD_APP_AGE)
@@ -28,14 +28,14 @@ async function handleApplicationMicSelect(interaction) {
 
   const otherServersInput = new TextInputBuilder()
     .setCustomId(MODAL_FIELD_APP_OTHER_SERVERS)
-    .setLabel('Byłeś na innych serwerach? Jakich?')
+    .setLabel('Byłeś Administratorem na innych serwerach? Jakich?')
     .setStyle(TextInputStyle.Paragraph)
     .setMaxLength(300)
     .setRequired(true);
 
   const ehExperienceInput = new TextInputBuilder()
     .setCustomId(MODAL_FIELD_APP_EH_EXPERIENCE)
-    .setLabel('Ile grasz w Emergency Hamburg?')
+    .setLabel('Znasz Obowiązek Administratora?')
     .setStyle(TextInputStyle.Short)
     .setMaxLength(100)
     .setRequired(true);
@@ -49,7 +49,7 @@ async function handleApplicationMicSelect(interaction) {
 
   const hoursInput = new TextInputBuilder()
     .setCustomId(MODAL_FIELD_APP_HOURS)
-    .setLabel('Ile masz godzin u nas na serwerze?')
+    .setLabel('Czy Potrafisz Pracować W Grupie?')
     .setStyle(TextInputStyle.Short)
     .setMaxLength(50)
     .setRequired(true);
